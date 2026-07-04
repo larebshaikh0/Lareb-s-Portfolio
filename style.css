@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f8fc;
+    color:#333;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:#1746A2;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    font-size:30px;
+    margin-bottom:5px;
+}
+
+.logo p{
+    font-size:14px;
+    margin-top:5px;
+}
+
+.logo i{
+    margin-right:8px;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    transition:.3s;
+}
+
+nav a:hover{
+    font-weight:bold;
+    text-decoration:underline;
+    color:#FFD93D;
+}
+
+/* ================= DIVIDER ================= */
+
+.divider{
+    width:100%;
+    height:6px;
+    background:#FF914D;
+}
+
+/* ================= SECTION ================= */
+
+section{
+    padding:70px 80px;
+    background:white;
+}
+
+section h2{
+    color:#1746A2;
+    font-size:34px;
+    margin-bottom:35px;
+}
+
+section h2:hover{
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+/* ================= ABOUT ================= */
+
+#about{
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+
+.about-image img{
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    border:5px solid #1746A2;
+    object-fit:cover;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h1{
+    color:#1746A2;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    line-height:1.8;
+    text-align:justify;
+    color:#555;
+}
+
+/* ================= SKILLS ================= */
+
+.skill-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    width:170px;
+    background:white;
+    border:2px solid #dcdcdc;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    border-color:#1746A2;
+    transform:translateY(-6px);
+}
+
+.card img{
+    width:60px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#1746A2;
+    margin-bottom:8px;
+}
+
+.card p{
+    color:#777;
+    font-size:14px;
+}
+
+/* ================= PROJECTS ================= */
+
+.project{
+    padding:25px 0;
+    border-bottom:2px solid #e5e5e5;
+}
+
+.project:last-child{
+    border-bottom:none;
+}
+
+.project h3{
+    color:#1746A2;
+    margin-bottom:10px;
+}
+
+.project p{
+    color:#555;
+}
+
+/* ================= RECOMMENDATIONS ================= */
+
+#recommendation-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.recommendation{
+    flex:1;
+    min-width:250px;
+    border:2px solid #dcdcdc;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    font-style:italic;
+    transition:.3s;
+}
+
+.recommendation:hover{
+    border-color:#1746A2;
+    transform:scale(1.03);
+}
+
+/* ================= FORM ================= */
+
+#recommendations h3{
+    margin-bottom:20px;
+    color:#1746A2;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:1px solid #bbb;
+    border-radius:8px;
+    margin-bottom:20px;
+    font-size:15px;
+}
+
+button{
+    background:#1746A2;
+    color:white;
+    border:none;
+    padding:12px 35px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0f2f72;
+}
+
+/* ================= HOME BUTTON ================= */
+
+.home{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#1746A2;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:24px;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+    transition:.3s;
+}
+
+.home:hover{
+    transform:scale(1.1);
+    background:#0f2f72;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+#about{
+    flex-direction:column;
+    text-align:center;
+}
+
+.about-text p{
+    text-align:center;
+}
+
+.skill-box{
+    justify-content:center;
+}
+
+#recommendation-container{
+    flex-direction:column;
+}
+
+section{
+    padding:40px;
+}
+
+.about-image img{
+    width:180px;
+    height:180px;
+}
+
+}
